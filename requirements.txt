@@ -1,0 +1,15 @@
+# Core dependencies (required for every script in this repository).
+# Versions below are what the experiments reported in the paper were run
+# with. The code has also been re-verified against the newer versions
+# in the comments (NumPy 2.5, SciPy 1.18, Numba 0.68, Matplotlib 3.11,
+# Python 3.13.18) and runs correctly there as well.
+numpy>=1.24        # paper: 2.3.5  |  re-verified: 2.5.3
+scipy>=1.10         # paper: 1.17.0 |  re-verified: 1.18.1
+numba>=0.58         # paper: 0.65.1 |  re-verified: 0.68.1
+matplotlib>=3.7     # paper: (figure generation only) |  re-verified: 3.11.2
+
+# Optional: only imported by the unused California-housing branch of
+# benchmark.py (activated by passing a CSV path as sys.argv[1], which the
+# paper's experiments do not do). Not required to run anything in this
+# repository as documented in README.md.
+# pandas>=2.0
